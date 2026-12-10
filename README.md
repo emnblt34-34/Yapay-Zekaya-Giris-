@@ -1,1 +1,1 @@
-# Yapay-Zekaya-Giri-
+# Yapay-Zekaya-Giris
